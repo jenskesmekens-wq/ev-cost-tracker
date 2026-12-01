@@ -1,44 +1,68 @@
 {
   "summary": {
-    "total_loaded": 287.52,
-    "market_cost": 91.39,
-    "actual_cost": 87.23,
+    "total_loaded": 315.16,
+    "market_cost": 100.11,
+    "actual_cost": 95.45,
     "total_savings": 4.16,
-    "avg_market_price": 0.3179,
-    "avg_actual_price": 0.3034
+    "avg_market_price": 0.3176,
+    "avg_actual_price": 0.3029
   },
   "energy_split": {
     "pv_direct": 3.89,
     "battery_pv": 9.57,
-    "battery_grid": 43.24,
-    "grid_direct": 230.82
+    "battery_grid": 51.57,
+    "grid_direct": 248.66
   },
   "latest_session": {
-    "date": "2026-11-29 23:30:58",
-    "kwh": 1.65,
+    "date": "2026-11-30 15:24:05",
+    "kwh": 1.48,
     "pv_direct": 0,
     "battery_pv": 0.0,
     "battery_grid": 0.0,
-    "grid_direct": 1.65,
-    "market_cost": 0.53,
-    "actual_cost": 0.53,
+    "grid_direct": 0,
+    "market_cost": 0.5,
+    "actual_cost": 0,
     "savings": 0,
-    "avg_cost_per_kwh": 0.3212
+    "avg_cost_per_kwh": 0
   },
   "monthly_summary": {
     "2026-11": {
-      "total_kwh": 287.52,
-      "market_cost": 91.39,
-      "actual_cost": 87.23,
+      "total_kwh": 315.16,
+      "market_cost": 100.11,
+      "actual_cost": 95.45,
       "savings": 4.16,
       "pv_direct": 3.89,
       "battery_pv": 9.59,
-      "battery_grid": 43.24,
-      "grid_direct": 230.83,
+      "battery_grid": 51.56,
+      "grid_direct": 248.67,
       "avg_cost_per_kwh": 0.3
     }
   },
   "sessions": [
+    {
+      "date": "2026-11-30 15:24:05",
+      "kwh": 1.48,
+      "pv_direct": 0,
+      "battery_pv": 0.0,
+      "battery_grid": 0.0,
+      "grid_direct": 0,
+      "market_cost": 0.5,
+      "actual_cost": 0,
+      "savings": 0,
+      "avg_cost_per_kwh": 0
+    },
+    {
+      "date": "2026-11-30 00:00:58",
+      "kwh": 26.16,
+      "pv_direct": 0,
+      "battery_pv": 0.0,
+      "battery_grid": 8.32,
+      "grid_direct": 17.84,
+      "market_cost": 8.22,
+      "actual_cost": 8.22,
+      "savings": 0,
+      "avg_cost_per_kwh": 0.3142
+    },
     {
       "date": "2026-11-29 23:30:58",
       "kwh": 1.65,
