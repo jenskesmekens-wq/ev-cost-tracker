@@ -1,41 +1,41 @@
 {
   "summary": {
-    "total_loaded": 335.9,
-    "market_cost": 106.69,
-    "actual_cost": 102.03,
-    "total_savings": 4.16,
-    "avg_market_price": 0.3176,
-    "avg_actual_price": 0.3038
+    "total_loaded": 356.75,
+    "market_cost": 113.23,
+    "actual_cost": 108.47,
+    "total_savings": 4.26,
+    "avg_market_price": 0.3174,
+    "avg_actual_price": 0.3041
   },
   "energy_split": {
     "pv_direct": 3.89,
-    "battery_pv": 9.57,
-    "battery_grid": 57.58,
-    "grid_direct": 263.39
+    "battery_pv": 9.89,
+    "battery_grid": 62.74,
+    "grid_direct": 278.75
   },
   "latest_session": {
-    "date": "2026-12-01 00:04:05",
-    "kwh": 20.74,
+    "date": "2026-12-02 00:04:05",
+    "kwh": 20.85,
     "pv_direct": 0,
-    "battery_pv": 0.0,
-    "battery_grid": 6.01,
-    "grid_direct": 14.73,
-    "market_cost": 6.58,
-    "actual_cost": 6.58,
-    "savings": 0,
-    "avg_cost_per_kwh": 0.3173
+    "battery_pv": 0.32,
+    "battery_grid": 5.16,
+    "grid_direct": 15.36,
+    "market_cost": 6.54,
+    "actual_cost": 6.44,
+    "savings": 0.1,
+    "avg_cost_per_kwh": 0.3089
   },
   "monthly_summary": {
     "2026-12": {
-      "total_kwh": 20.74,
-      "market_cost": 6.58,
-      "actual_cost": 6.58,
-      "savings": 0,
+      "total_kwh": 41.59,
+      "market_cost": 13.12,
+      "actual_cost": 13.02,
+      "savings": 0.1,
       "pv_direct": 0,
-      "battery_pv": 0.0,
-      "battery_grid": 6.01,
-      "grid_direct": 14.73,
-      "avg_cost_per_kwh": 0.32
+      "battery_pv": 0.32,
+      "battery_grid": 11.17,
+      "grid_direct": 30.09,
+      "avg_cost_per_kwh": 0.31
     },
     "2026-11": {
       "total_kwh": 315.16,
@@ -50,6 +50,18 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-02 00:04:05",
+      "kwh": 20.85,
+      "pv_direct": 0,
+      "battery_pv": 0.32,
+      "battery_grid": 5.16,
+      "grid_direct": 15.36,
+      "market_cost": 6.54,
+      "actual_cost": 6.44,
+      "savings": 0.1,
+      "avg_cost_per_kwh": 0.3089
+    },
     {
       "date": "2026-12-01 00:04:05",
       "kwh": 20.74,
