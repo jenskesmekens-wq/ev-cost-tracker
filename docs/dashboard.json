@@ -1,41 +1,41 @@
 {
   "summary": {
-    "total_loaded": 457.52,
-    "market_cost": 146.86,
-    "actual_cost": 142.03,
+    "total_loaded": 475.57,
+    "market_cost": 151.1,
+    "actual_cost": 146.27,
     "total_savings": 4.33,
-    "avg_market_price": 0.321,
-    "avg_actual_price": 0.3104
+    "avg_market_price": 0.3177,
+    "avg_actual_price": 0.3076
   },
   "energy_split": {
     "pv_direct": 3.89,
     "battery_pv": 10.07,
-    "battery_grid": 86.73,
-    "grid_direct": 355.35
+    "battery_grid": 88.72,
+    "grid_direct": 371.41
   },
   "latest_session": {
-    "date": "2026-12-12 00:09:09",
-    "kwh": 27.53,
+    "date": "2026-12-13 03:04:09",
+    "kwh": 18.05,
     "pv_direct": 0,
     "battery_pv": 0.0,
-    "battery_grid": 4.86,
-    "grid_direct": 22.67,
-    "market_cost": 8.69,
-    "actual_cost": 8.69,
+    "battery_grid": 1.99,
+    "grid_direct": 16.06,
+    "market_cost": 4.24,
+    "actual_cost": 4.24,
     "savings": 0,
-    "avg_cost_per_kwh": 0.3157
+    "avg_cost_per_kwh": 0.2349
   },
   "monthly_summary": {
     "2026-12": {
-      "total_kwh": 142.36,
-      "market_cost": 46.75,
-      "actual_cost": 46.58,
+      "total_kwh": 160.41,
+      "market_cost": 50.99,
+      "actual_cost": 50.82,
       "savings": 0.17,
       "pv_direct": 0,
       "battery_pv": 0.5,
-      "battery_grid": 35.17,
-      "grid_direct": 106.68,
-      "avg_cost_per_kwh": 0.33
+      "battery_grid": 37.16,
+      "grid_direct": 122.74,
+      "avg_cost_per_kwh": 0.32
     },
     "2026-11": {
       "total_kwh": 315.16,
@@ -50,6 +50,18 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-13 03:04:09",
+      "kwh": 18.05,
+      "pv_direct": 0,
+      "battery_pv": 0.0,
+      "battery_grid": 1.99,
+      "grid_direct": 16.06,
+      "market_cost": 4.24,
+      "actual_cost": 4.24,
+      "savings": 0,
+      "avg_cost_per_kwh": 0.2349
+    },
     {
       "date": "2026-12-12 00:09:09",
       "kwh": 27.53,
