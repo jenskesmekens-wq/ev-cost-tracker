@@ -1,40 +1,40 @@
 {
   "summary": {
-    "total_loaded": 475.57,
-    "market_cost": 151.1,
-    "actual_cost": 146.27,
-    "total_savings": 4.33,
-    "avg_market_price": 0.3177,
-    "avg_actual_price": 0.3076
+    "total_loaded": 483.63,
+    "market_cost": 153.7,
+    "actual_cost": 148.83,
+    "total_savings": 4.37,
+    "avg_market_price": 0.3178,
+    "avg_actual_price": 0.3077
   },
   "energy_split": {
-    "pv_direct": 3.89,
+    "pv_direct": 4.03,
     "battery_pv": 10.07,
-    "battery_grid": 88.72,
-    "grid_direct": 371.41
+    "battery_grid": 89.74,
+    "grid_direct": 378.31
   },
   "latest_session": {
-    "date": "2026-12-13 03:04:09",
-    "kwh": 18.05,
-    "pv_direct": 0,
+    "date": "2026-12-14 14:02:21",
+    "kwh": 8.06,
+    "pv_direct": 0.14,
     "battery_pv": 0.0,
-    "battery_grid": 1.99,
-    "grid_direct": 16.06,
-    "market_cost": 4.24,
-    "actual_cost": 4.24,
-    "savings": 0,
-    "avg_cost_per_kwh": 0.2349
+    "battery_grid": 1.02,
+    "grid_direct": 6.9,
+    "market_cost": 2.6,
+    "actual_cost": 2.56,
+    "savings": 0.04,
+    "avg_cost_per_kwh": 0.3176
   },
   "monthly_summary": {
     "2026-12": {
-      "total_kwh": 160.41,
-      "market_cost": 50.99,
-      "actual_cost": 50.82,
-      "savings": 0.17,
-      "pv_direct": 0,
+      "total_kwh": 168.47,
+      "market_cost": 53.59,
+      "actual_cost": 53.38,
+      "savings": 0.21,
+      "pv_direct": 0.14,
       "battery_pv": 0.5,
-      "battery_grid": 37.16,
-      "grid_direct": 122.74,
+      "battery_grid": 38.18,
+      "grid_direct": 129.64,
       "avg_cost_per_kwh": 0.32
     },
     "2026-11": {
@@ -50,6 +50,18 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-14 14:02:21",
+      "kwh": 8.06,
+      "pv_direct": 0.14,
+      "battery_pv": 0.0,
+      "battery_grid": 1.02,
+      "grid_direct": 6.9,
+      "market_cost": 2.6,
+      "actual_cost": 2.56,
+      "savings": 0.04,
+      "avg_cost_per_kwh": 0.3176
+    },
     {
       "date": "2026-12-13 03:04:09",
       "kwh": 18.05,
