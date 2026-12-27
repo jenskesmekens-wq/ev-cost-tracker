@@ -298,7 +298,7 @@
       "day": "today",
       "hour": 6,
       "hour_label": "06:00",
-      "is_current": true,
+      "is_current": false,
       "is_negative": false,
       "price_category": "very_cheap"
     },
@@ -310,7 +310,7 @@
       "day": "today",
       "hour": 6,
       "hour_label": "06:00",
-      "is_current": true,
+      "is_current": false,
       "is_negative": false,
       "price_category": "very_cheap"
     },
@@ -322,7 +322,7 @@
       "day": "today",
       "hour": 6,
       "hour_label": "06:00",
-      "is_current": true,
+      "is_current": false,
       "is_negative": false,
       "price_category": "very_cheap"
     },
@@ -334,7 +334,7 @@
       "day": "today",
       "hour": 6,
       "hour_label": "06:00",
-      "is_current": true,
+      "is_current": false,
       "is_negative": false,
       "price_category": "very_cheap"
     },
@@ -634,7 +634,7 @@
       "day": "today",
       "hour": 13,
       "hour_label": "13:00",
-      "is_current": false,
+      "is_current": true,
       "is_negative": false,
       "price_category": "cheap"
     },
@@ -646,7 +646,7 @@
       "day": "today",
       "hour": 13,
       "hour_label": "13:00",
-      "is_current": false,
+      "is_current": true,
       "is_negative": false,
       "price_category": "cheap"
     },
@@ -658,7 +658,7 @@
       "day": "today",
       "hour": 13,
       "hour_label": "13:00",
-      "is_current": false,
+      "is_current": true,
       "is_negative": false,
       "price_category": "cheap"
     },
@@ -670,7 +670,7 @@
       "day": "today",
       "hour": 13,
       "hour_label": "13:00",
-      "is_current": false,
+      "is_current": true,
       "is_negative": false,
       "price_category": "cheap"
     },
@@ -1164,5 +1164,5 @@
     },
     "tomorrow": null
   },
-  "fetched_at": "2026-12-27T05:39:31.762Z"
+  "fetched_at": "2026-12-27T12:06:02.075Z"
 }
